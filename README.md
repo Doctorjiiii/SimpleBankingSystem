@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Simple Banking Management System
 
 A BCA educational desktop project built with Core Java, Swing, JDBC, Maven and MySQL/MariaDB. It manages customers and accounts, performs deposits/withdrawals/transfers, shows saved transaction history, calculates a dashboard and exports reports as CSV.
