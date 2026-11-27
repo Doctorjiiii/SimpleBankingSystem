@@ -1,0 +1,5 @@
+# Copy this file to database.properties and supply your own local credentials.
+# The real database.properties file is ignored by Git and not packaged by Maven.
+db.url=jdbc:mysql://localhost:3306/simple_banking_db?connectTimeout=5000&socketTimeout=5000
+db.user=YOUR_DATABASE_USER
+db.password=YOUR_DATABASE_PASSWORD

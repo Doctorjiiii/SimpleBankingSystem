@@ -1,0 +1,7 @@
+# Local credentials must never be committed.
+/config/database.properties
+/target/
+*.log
+.DS_Store
+.idea/
+*.iml
