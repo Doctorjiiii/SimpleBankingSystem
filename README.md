@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simple Banking Management System
 
 A BCA educational desktop project built with Core Java, Swing, JDBC, Maven and MySQL/MariaDB. It manages customers and accounts, performs deposits/withdrawals/transfers, shows saved transaction history, calculates a dashboard and exports reports as CSV.
@@ -184,3 +185,7 @@ Start the application with `mvn exec:java`. Check navigation, forms and report e
 - All tests use identified fixtures and clean up only those rows in foreign-key order. No existing real customer data is reset.
 
 A classroom demonstration requires XAMPP/configuration to be available and manual checks of the application screens and workflows.
+=======
+# SimpleBankingSystem
+A Java-based Banking Management System using Swing, JDBC, MySQL and Maven.
+>>>>>>> ca961e0e3a1ca9d6bfc9be878b561b8172978803
